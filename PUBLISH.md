@@ -59,7 +59,7 @@ npm view dsh-strata-preset version --registry=https://registry.npmjs.org
 ```powershell
 winget install --id Git.Git -e --source winget     # 装完重开终端
 cd C:\Users\86136\Documents\strata
-git init; git add -A; git commit -m "Strata preset 2.2.0"
+git init; git add -A; git commit -m "Strata preset 2.3.0"
 git branch -M main
 git remote add origin https://github.com/<用户名>/dsh-strata-preset.git
 git push -u origin main
