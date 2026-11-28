@@ -1,7 +1,7 @@
 {
   "name": "dsh-strata-preset",
-  "version": "2.2.0",
-  "description": "Strata (层积) agent preset: the loop report-image -> assert-kernel -> pre-register criterion -> act -> return with a new image, with six failure modes, an update gate, and one-way pairs. Config-only bundle: declares one @deepseek-ai/dsh-agent-preset row and mounts a full per-agent tool surface.",
+  "version": "2.3.0",
+  "description": "Strata (层积) agent preset aligned to F1-F25: three-layer kernel, six failures on three axes plus selection bias, two-stage re-cognition with an update gate, one-way pairs with a record-budgeted reverse bound, plus measure-free layers, convergence-versus-consistency, and loop closure. Config-only bundle: declares one @deepseek-ai/dsh-agent-preset row and mounts a full per-agent tool surface.",
   "type": "module",
   "license": "MIT",
   "icon": "./icon.svg",
