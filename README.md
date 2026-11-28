@@ -8,7 +8,8 @@
 > 报像 → 断言核 → 预登记判据 → 行动 → 用新像回来
 
 模式只写能在**一次任务里被违反**的部分。一条规则如果在一次任务里无法被执行、也无法被违反，它就不
-该出现在 preset 里。
+该出现在 preset 里。persona 对齐理论主稿《认知世界，改造世界》（498 行，2026-11-23 修订，条款号
+F1–F25）；逐条对应见 [`docs/THEORY.md`](docs/THEORY.md)。
 
 - 它不是一个新工具。装完只多一个模式选项，**要在新会话里选中它**才生效。
 - 它是纯配置包：没有 JS 入口、没有安装脚本、没有运行时依赖。
@@ -18,10 +19,12 @@
 
 | 部分 | 落到会话里的东西 |
 |---|---|
-| persona | 回路本身；两档长度门槛（可回滚的局部改动写一行结论，不可逆／跨版本·层级·作用域走全套）；六个失败词 |
-| 失败轴 | 狭窄／畸变／无解／不稳定／前向模型错／选择偏差——每个都配着能把它和邻居分开的那支探针 |
+| persona | 回路本身；两档长度门槛（可回滚的局部改动写一行结论，不可逆按记录预算 `rec > b_max` 判，或跨版本·层级·作用域才走全套）；六种失败、更新闸门、单向对、三词的区分 |
+| 像与核 | 三层核（映射／投影／自在）**类型都写得下，差在外延**；可辨是核的补集，也是唯一写得下来的那半；核不可报，检验只在换核的位移里——所以预登记一律落在可观测量上 |
+| 链与网 | 认知的核是复合的：总核只能前推 `ker(g∘f)＝f⁻¹(ker g)`，**只能跑一遍**；串联只减可辨、并联只增可辨、网＝`∩_p ker(f_p)`，合并点要相容；带宽／容差／同余／𝒪 按段给；该修哪段看 `argmax Δn_i／c_i`，不看哪段丢得多 |
+| 失败轴 | 狭窄／畸变／无解／不稳定／模型误设／选择偏差——每个都配着能把它和邻居分开的那支探针；畸变判据是双 Lipschitz 失真（折叠给 ∞），**并联不必然治畸变**，近等距的一条只算锚定 |
 | 更新闸门 | 先写干预作用在**哪一侧**（装置侧／对象侧），再归成伪影／假象／真象／未定 |
-| 单向对 | 被禁止的是"返回"，不是读数；反向路径由一条**在换核之前**写定的上界 ε 限定 |
+| 单向对 | 被禁止的是"返回"，不是读数；可行形态 `P[反向 ∧ rec ≤ b] ≤ ε_↩`，**b 不写，ε_↩ 没有指称**；判据在换核之前写定 |
 | 工具面 | 文件（read/write/edit/图片）、shell 与持久终端、后台任务、定时、技能、目标、计划模式、压缩、子代理／workflow／ralph、会话查询、web、todo、present |
 
 Host 已经全局提供的（插件管理、Cordis 检视、Office 技能、web provider）**故意不重复挂载**，重复挂
@@ -83,12 +86,14 @@ Windows 与 POSIX 只差一处：`tool-bash` 在 win32 下禁用，`tool-pwsh` �
 
 ## English summary
 
-A config-only DeepSeek Harness agent preset. It declares one `@deepseek-ai/dsh-agent-preset` row
-(`id: strata`, `order: 5`) plus a per-agent tool surface, and turns a single idea into an action
-discipline: report the image, assert the kernel, pre-register the criterion, act, come back with a
-new image — with six failure modes on three axes, an update gate, and one-way pairs bounded by a
-pre-registered ε. Install it, then pick **Strata** in a new session. No Host services, no install
-scripts, no runtime dependencies. Compatible with dsh `>= 0.2.2-rc.3`. MIT.
+A config-only DeepSeek Harness agent preset, aligned to a 498-line theory draft (clauses F1–F25). It
+declares one `@deepseek-ai/dsh-agent-preset` row (`id: strata`, `order: 5`) plus a per-agent tool
+surface, and turns a single idea into an action discipline: report the image, assert the kernel,
+pre-register the criterion, act, come back with a new image — with a composed-kernel rule (series
+loses, parallel gains, a network intersects), six failure modes on three axes, an update gate, and
+one-way pairs bounded by ε_↩ under a written record budget b. Install it, then pick **Strata** in a
+new session. No Host services, no install scripts, no runtime dependencies. Compatible with dsh
+`>= 0.2.2-rc.3`. MIT.
 
 ## 许可
 
