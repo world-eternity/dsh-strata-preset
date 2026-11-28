@@ -58,6 +58,18 @@
       },
       "versions": [
         {
+          "version": "2.3.0",
+          "publishTimestamp": 1795836342,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/world-eternity/dsh-strata-preset",
+            "commit": "945884e65b39fbce095afbaf5915d4049f4c3035"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3"
+          }
+        },
+        {
           "version": "2.2.0",
           "publishTimestamp": 1794888201,
           "source": {
